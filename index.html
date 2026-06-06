@@ -1,0 +1,52 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Task 3 Project</title>
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
+
+    <h1>Task 3 Project</h1>
+
+    <!-- Quiz App -->
+    <div class="card">
+        <h2>Quiz App</h2>
+
+        <p id="question"></p>
+
+        <input
+            type="text"
+            id="answer"
+            placeholder="Enter Answer"
+        >
+
+        <button onclick="checkAnswer()">
+            Submit Answer
+        </button>
+
+        <p id="score"></p>
+    </div>
+
+    <!-- Weather Dashboard -->
+    <div class="card">
+        <h2>Weather Dashboard</h2>
+
+        <input
+            type="text"
+            id="city"
+            placeholder="Enter City"
+        >
+
+        <button onclick="getWeather()">
+            Get Weather
+        </button>
+
+        <div id="weatherResult"></div>
+    </div>
+
+    <script src="script.js"></script>
+
+</body>
+</html>
